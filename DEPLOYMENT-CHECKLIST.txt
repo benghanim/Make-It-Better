@@ -1,0 +1,16 @@
+MAKE IT BETTER — DEPLOYMENT CHECKLIST
+
+[ ] Extract ZIP in iPhone Files app
+[ ] Create GitHub account / sign in
+[ ] Create repository named make-it-better
+[ ] Upload the CONTENTS of make_it_better folder to repository root
+[ ] Verify index.html is at repository root
+[ ] Connect GitHub repository at https://app.netlify.com/start
+[ ] Build command: leave blank
+[ ] Publish directory: .
+[ ] Deploy and wait for Published status
+[ ] Open Netlify HTTPS URL in Safari
+[ ] Share > Add to Home Screen > Open as Web App > Add
+[ ] Add a test agenda and reopen app
+[ ] Export a backup
+[ ] Test offline after first successful online load
